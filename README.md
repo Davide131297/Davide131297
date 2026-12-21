@@ -4,6 +4,8 @@
 Ich studiere Softwareentwicklung und baue am liebsten Web-Anwendungen, die echte Daten verständlich machen: von Dashboards über Politik und Sport bis hin zu kleinen Tools für meine Hobbys.
 
 - 🔭 Aktuell arbeite ich an meinem **TV Politik Dashboard** und an weiteren Projekten mit Next.js und Supabase
+- 🤖 Ich nutze KI nicht nur als Hilfe beim Entwickeln, sondern baue sie auch direkt in meine Projekte ein
+- ☁️ Ich arbeite mit Cloud-Diensten wie Google Cloud (GCP) und AWS
 - 🌱 Ich vertiefe gerade mein Wissen rund um moderne Fullstack-Entwicklung mit React und Next.js
 - 📫 Erreichbar über [LinkedIn](https://www.linkedin.com/in/davide-chiffi/) oder mein [Portfolio](https://davide-chiffi.de)
 
@@ -20,6 +22,10 @@ Ich studiere Softwareentwicklung und baue am liebsten Web-Anwendungen, die echte
 **Backend & Datenbanken**
 
 ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)
+
+**KI & Cloud**
+
+![KI-Integration](https://img.shields.io/badge/KI--Integration-LLMs_in_Projekten-8A2BE2?style=for-the-badge&logo=openai&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 **Tools & Deployment**
 
